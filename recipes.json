@@ -1,0 +1,304 @@
+[
+  {
+    "id": "r001",
+    "title": "Vegetable Khichdi",
+    "cuisine": "Indian",
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": ["rice", "yellow moong dal", "carrot", "peas", "turmeric", "cumin seeds", "ghee", "salt"],
+    "steps": [
+      "Wash rice and dal together, soak for 10 minutes.",
+      "Heat ghee, add cumin seeds and let them splutter.",
+      "Add chopped carrot and peas, saute for 2 minutes.",
+      "Add rice, dal, turmeric and salt, mix well.",
+      "Add 4 cups water, pressure cook for 3 whistles.",
+      "Serve hot with a dollop of ghee."
+    ],
+    "time_minutes": 30
+  },
+  {
+    "id": "r002",
+    "title": "Tomato Basil Pasta",
+    "cuisine": "Italian",
+    "diet": ["vegetarian"],
+    "ingredients": ["pasta", "tomato", "garlic", "basil", "olive oil", "salt", "black pepper", "parmesan cheese"],
+    "steps": [
+      "Boil pasta in salted water until al dente.",
+      "Heat olive oil, saute chopped garlic until fragrant.",
+      "Add chopped tomatoes, cook until soft and pulpy.",
+      "Add salt, pepper, and torn basil leaves.",
+      "Toss cooked pasta into the sauce.",
+      "Top with grated parmesan and serve."
+    ],
+    "time_minutes": 25
+  },
+  {
+    "id": "r003",
+    "title": "Paneer Bhurji",
+    "cuisine": "Indian",
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": ["paneer", "onion", "tomato", "green chili", "turmeric", "cumin seeds", "oil", "coriander leaves"],
+    "steps": [
+      "Heat oil, add cumin seeds until they splutter.",
+      "Add chopped onion, saute until translucent.",
+      "Add chopped tomato and green chili, cook until soft.",
+      "Add turmeric and crumbled paneer, mix gently.",
+      "Cook for 3-4 minutes, garnish with coriander leaves."
+    ],
+    "time_minutes": 20
+  },
+  {
+    "id": "r004",
+    "title": "Egg Fried Rice",
+    "cuisine": "Chinese",
+    "diet": ["non-vegetarian"],
+    "ingredients": ["rice", "egg", "spring onion", "carrot", "soy sauce", "garlic", "oil", "salt"],
+    "steps": [
+      "Heat oil in a wok, scramble eggs and set aside.",
+      "Saute garlic, then add chopped carrot.",
+      "Add cooked rice and soy sauce, toss well.",
+      "Mix in scrambled egg and spring onion.",
+      "Stir fry on high heat for 2 minutes, serve hot."
+    ],
+    "time_minutes": 20
+  },
+  {
+    "id": "r005",
+    "title": "Chickpea Salad",
+    "cuisine": "Mediterranean",
+    "diet": ["vegan", "gluten-free"],
+    "ingredients": ["chickpeas", "cucumber", "tomato", "onion", "lemon juice", "olive oil", "parsley", "salt"],
+    "steps": [
+      "Drain and rinse boiled chickpeas.",
+      "Chop cucumber, tomato, and onion finely.",
+      "Mix all vegetables with chickpeas in a bowl.",
+      "Add lemon juice, olive oil, salt, and chopped parsley.",
+      "Toss well and chill before serving."
+    ],
+    "time_minutes": 15
+  },
+  {
+    "id": "r006",
+    "title": "Masoor Dal Tadka",
+    "cuisine": "Indian",
+    "diet": ["vegan", "gluten-free"],
+    "ingredients": ["red lentils", "onion", "tomato", "garlic", "cumin seeds", "turmeric", "oil", "coriander leaves"],
+    "steps": [
+      "Boil red lentils with turmeric until soft.",
+      "Heat oil, add cumin seeds, garlic and chopped onion.",
+      "Saute until golden, add chopped tomato.",
+      "Pour this tempering over the boiled dal.",
+      "Simmer for 5 minutes, garnish with coriander."
+    ],
+    "time_minutes": 30
+  },
+  {
+    "id": "r007",
+    "title": "Grilled Chicken Salad",
+    "cuisine": "Continental",
+    "diet": ["non-vegetarian", "gluten-free"],
+    "ingredients": ["chicken breast", "lettuce", "cucumber", "cherry tomato", "olive oil", "lemon juice", "salt", "black pepper"],
+    "steps": [
+      "Season chicken breast with salt and pepper.",
+      "Grill chicken until fully cooked, then slice.",
+      "Toss lettuce, cucumber, and cherry tomato in a bowl.",
+      "Add olive oil and lemon juice as dressing.",
+      "Top with sliced grilled chicken and serve."
+    ],
+    "time_minutes": 25
+  },
+  {
+    "id": "r008",
+    "title": "Vegetable Stir Fry",
+    "cuisine": "Chinese",
+    "diet": ["vegan", "gluten-free"],
+    "ingredients": ["broccoli", "carrot", "bell pepper", "garlic", "soy sauce", "oil", "spring onion"],
+    "steps": [
+      "Heat oil in a wok on high flame.",
+      "Add garlic, saute for 30 seconds.",
+      "Add chopped broccoli, carrot, and bell pepper.",
+      "Stir fry for 4-5 minutes until crisp-tender.",
+      "Add soy sauce, toss, and garnish with spring onion."
+    ],
+    "time_minutes": 15
+  },
+  {
+    "id": "r009",
+    "title": "Aloo Paratha",
+    "cuisine": "Indian",
+    "diet": ["vegetarian"],
+    "ingredients": ["wheat flour", "potato", "green chili", "coriander leaves", "cumin powder", "ghee", "salt"],
+    "steps": [
+      "Boil and mash potatoes, mix with spices and coriander.",
+      "Make a soft dough with wheat flour and water.",
+      "Stuff dough balls with the potato mixture.",
+      "Roll gently into flatbreads.",
+      "Cook on a hot tawa with ghee until golden on both sides."
+    ],
+    "time_minutes": 35
+  },
+  {
+    "id": "r010",
+    "title": "Spaghetti Aglio e Olio",
+    "cuisine": "Italian",
+    "diet": ["vegan"],
+    "ingredients": ["spaghetti", "garlic", "olive oil", "red chili flakes", "parsley", "salt"],
+    "steps": [
+      "Boil spaghetti in salted water until al dente.",
+      "Heat olive oil, gently fry thinly sliced garlic until golden.",
+      "Add red chili flakes.",
+      "Toss cooked spaghetti into the garlic oil.",
+      "Garnish with chopped parsley and serve."
+    ],
+    "time_minutes": 20
+  },
+  {
+    "id": "r011",
+    "title": "Besan Chilla",
+    "cuisine": "Indian",
+    "diet": ["vegan", "gluten-free"],
+    "ingredients": ["gram flour", "onion", "tomato", "green chili", "turmeric", "coriander leaves", "oil", "salt"],
+    "steps": [
+      "Mix gram flour with water to make a smooth batter.",
+      "Add chopped onion, tomato, chili, turmeric, salt and coriander.",
+      "Heat a pan, pour a ladle of batter and spread thin.",
+      "Drizzle oil around edges, cook until golden on both sides.",
+      "Serve hot with chutney."
+    ],
+    "time_minutes": 20
+  },
+  {
+    "id": "r012",
+    "title": "Butter Chicken",
+    "cuisine": "Indian",
+    "diet": ["non-vegetarian", "gluten-free"],
+    "ingredients": ["chicken", "tomato", "butter", "cream", "garlic", "ginger", "garam masala", "kasuri methi"],
+    "steps": [
+      "Marinate chicken and grill or pan-sear until cooked.",
+      "Make a tomato-based gravy with garlic and ginger.",
+      "Blend the gravy smooth, return to pan with butter.",
+      "Add cooked chicken, cream, and garam masala.",
+      "Simmer for 10 minutes, finish with kasuri methi."
+    ],
+    "time_minutes": 45
+  },
+  {
+    "id": "r013",
+    "title": "Quinoa Veggie Bowl",
+    "cuisine": "Continental",
+    "diet": ["vegan", "gluten-free"],
+    "ingredients": ["quinoa", "cucumber", "cherry tomato", "chickpeas", "olive oil", "lemon juice", "salt"],
+    "steps": [
+      "Cook quinoa until fluffy, let it cool slightly.",
+      "Chop cucumber and cherry tomato.",
+      "Mix quinoa, vegetables, and chickpeas in a bowl.",
+      "Dress with olive oil, lemon juice, and salt.",
+      "Toss well and serve."
+    ],
+    "time_minutes": 20
+  },
+  {
+    "id": "r014",
+    "title": "Mushroom Soup",
+    "cuisine": "Continental",
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": ["mushroom", "onion", "garlic", "butter", "cream", "vegetable stock", "salt", "black pepper"],
+    "steps": [
+      "Saute onion and garlic in butter until soft.",
+      "Add sliced mushrooms, cook until they release moisture.",
+      "Add vegetable stock, simmer for 10 minutes.",
+      "Blend until smooth, return to pan.",
+      "Stir in cream, season with salt and pepper."
+    ],
+    "time_minutes": 30
+  },
+  {
+    "id": "r015",
+    "title": "Chana Masala",
+    "cuisine": "Indian",
+    "diet": ["vegan", "gluten-free"],
+    "ingredients": ["chickpeas", "onion", "tomato", "garlic", "ginger", "garam masala", "oil", "coriander leaves"],
+    "steps": [
+      "Heat oil, saute chopped onion, garlic and ginger.",
+      "Add chopped tomato, cook until soft and pulpy.",
+      "Add garam masala and boiled chickpeas.",
+      "Simmer for 10 minutes, mashing a few chickpeas for thickness.",
+      "Garnish with coriander leaves and serve."
+    ],
+    "time_minutes": 35
+  },
+  {
+    "id": "r016",
+    "title": "Caprese Salad",
+    "cuisine": "Italian",
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": ["tomato", "mozzarella cheese", "basil", "olive oil", "salt", "black pepper"],
+    "steps": [
+      "Slice tomato and mozzarella into rounds.",
+      "Arrange alternating slices on a plate.",
+      "Tuck fresh basil leaves between slices.",
+      "Drizzle olive oil, season with salt and pepper.",
+      "Serve fresh at room temperature."
+    ],
+    "time_minutes": 10
+  },
+  {
+    "id": "r017",
+    "title": "Vegetable Fried Noodles",
+    "cuisine": "Chinese",
+    "diet": ["vegan"],
+    "ingredients": ["noodles", "cabbage", "carrot", "bell pepper", "soy sauce", "garlic", "oil", "spring onion"],
+    "steps": [
+      "Boil noodles until just cooked, drain and set aside.",
+      "Heat oil, saute garlic then add shredded cabbage and carrot.",
+      "Add bell pepper, stir fry for 2 minutes.",
+      "Add boiled noodles and soy sauce, toss well.",
+      "Garnish with spring onion and serve."
+    ],
+    "time_minutes": 20
+  },
+  {
+    "id": "r018",
+    "title": "Rajma Curry",
+    "cuisine": "Indian",
+    "diet": ["vegan", "gluten-free"],
+    "ingredients": ["kidney beans", "onion", "tomato", "garlic", "ginger", "garam masala", "oil", "coriander leaves"],
+    "steps": [
+      "Soak and boil kidney beans until soft.",
+      "Heat oil, saute onion, garlic and ginger.",
+      "Add chopped tomato and garam masala, cook until thick.",
+      "Add boiled rajma along with its stock, simmer 15 minutes.",
+      "Garnish with coriander leaves, serve with rice."
+    ],
+    "time_minutes": 45
+  },
+  {
+    "id": "r019",
+    "title": "Omelette with Toast",
+    "cuisine": "Continental",
+    "diet": ["non-vegetarian"],
+    "ingredients": ["egg", "onion", "tomato", "bread", "butter", "salt", "black pepper"],
+    "steps": [
+      "Whisk eggs with salt and pepper.",
+      "Add chopped onion and tomato to the eggs.",
+      "Pour onto a hot buttered pan, cook until set.",
+      "Toast bread slices with butter.",
+      "Serve omelette with buttered toast."
+    ],
+    "time_minutes": 15
+  },
+  {
+    "id": "r020",
+    "title": "Palak Paneer",
+    "cuisine": "Indian",
+    "diet": ["vegetarian", "gluten-free"],
+    "ingredients": ["spinach", "paneer", "onion", "tomato", "garlic", "cream", "garam masala", "oil"],
+    "steps": [
+      "Blanch spinach and blend into a smooth puree.",
+      "Heat oil, saute onion, garlic, and tomato.",
+      "Add the spinach puree and garam masala, simmer.",
+      "Add cubed paneer, cook for 5 minutes.",
+      "Finish with a swirl of cream, serve hot."
+    ],
+    "time_minutes": 30
+  }
+]

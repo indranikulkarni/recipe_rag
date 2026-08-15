@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+chroma_db/
+recipe_index.pkl
+.venv/
+venv/
+*.env
