@@ -18,7 +18,7 @@ from sentence_transformers import SentenceTransformer
 RECIPES_PATH = Path("recipes.json")
 CHROMA_DIR = "chroma_db"
 COLLECTION_NAME = "recipes"
-EMBEDDING_MODEL = "all-MiniLM-L6-v2"  # small, fast, free, runs locally
+EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 
 
 def recipe_to_text(recipe: dict) -> str:
@@ -46,7 +46,6 @@ def main():
     print("Setting up Chroma vector store...")
     client = chromadb.PersistentClient(path=CHROMA_DIR)
 
-    # Fresh start each time this script runs, so re-running is safe.
     try:
         client.delete_collection(COLLECTION_NAME)
     except Exception:

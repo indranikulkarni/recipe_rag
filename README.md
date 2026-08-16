@@ -4,12 +4,14 @@ Give the app a list of ingredients you have at home, and it recommends a real re
 
 ## How it works
 
-1. **Embed**: every recipe in `recipes.json` is converted into a vector (a numerical representation of its meaning) using a sentence-transformer model.
-2. **Store**: those vectors are saved in a local vector database (ChromaDB).
-3. **Retrieve**: when you type your ingredients, they're embedded the same way, and the closest matching recipes are pulled from the database.
+1. **Embed**: every recipe in `recipes.json` is converted into a TF-IDF vector (a numerical representation based on word importance) using scikit-learn. This is lightweight and needs no big model download.
+2. **Store**: those vectors are saved to a local index file (`recipe_index.pkl`) using pickle.
+3. **Retrieve**: when you type your ingredients, they're vectorized the same way, and the closest matching recipes are found using cosine similarity.
 4. **Generate**: only those retrieved recipes are handed to an LLM (Llama 3.1 via Groq), which writes a clear recommendation and explanation — grounded strictly in the retrieved data, not invented.
 
 This retrieve-then-generate pattern is what makes it "RAG" (Retrieval-Augmented Generation): the LLM never answers from its own general knowledge alone, only from what was retrieved.
+
+> **Note on the embedding approach:** this version uses TF-IDF (via scikit-learn) instead of a neural embedding model (like sentence-transformers), specifically to avoid a large PyTorch download. TF-IDF is a classic, well-understood retrieval technique and is genuinely appropriate for a small, keyword-rich dataset like recipes. If asked in your viva why you chose it, this is an honest and defensible answer: it keeps the project fast to set up and easy to explain, while still demonstrating the full retrieve-then-generate RAG pattern.
 
 ## Project files
 
@@ -29,12 +31,13 @@ This retrieve-then-generate pattern is what makes it "RAG" (Retrieval-Augmented 
    ```
    pip install -r requirements.txt
    ```
+   This is lightweight (streamlit, scikit-learn, groq, numpy) — no PyTorch, so it installs quickly even on a slow connection.
 
-3. **Build the vector index** (run once, or again if you edit `recipes.json`):
+3. **Build the index** (run once, or again if you edit `recipes.json`):
    ```
    python build_index.py
    ```
-   This downloads a small embedding model (~80MB) the first time — needs internet.
+   This runs instantly — no model download needed.
 
 4. **Run the app:**
    ```
